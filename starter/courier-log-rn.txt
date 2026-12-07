@@ -1,0 +1,28 @@
+Courier app log (React Native build), exported from a courier's phone
+Phone: Moto G7 Play, Android 10, 2 GB memory
+App: version 1.3.0 (build 21), installed Wednesday 11 November 2026
+Names and phone numbers are removed from this excerpt. Times are the phone's clock.
+
+2026-11-12 08:02:44 INFO  start; cached list found (25 items, saved 2026-11-11 17:41)
+2026-11-12 08:02:46 INFO  GET /deliveries?limit=50&page=1 -> 200 (25 items, ids 1-25)
+2026-11-12 08:02:46 INFO  showing 25 deliveries
+2026-11-12 11:40:12 INFO  POST /deliveries/9/complete -> 200
+2026-11-12 14:58:09 INFO  GET /deliveries?limit=50&page=1 -> 200 (25 items, ids 10-34)
+2026-11-12 14:58:09 INFO  showing 25 deliveries
+2026-11-12 15:07:30 INFO  GET /deliveries?limit=50&page=1 -> 200 (25 items, ids 31-55)
+2026-11-12 15:07:31 ERROR TypeError: d.amount.toFixed is not a function (it is undefined)
+    at DeliveriesScreen (src/DeliveriesScreen.tsx:30:46)
+    at Array.map (native)
+2026-11-12 15:07:31 INFO  render failed; screen is blank
+2026-11-12 15:07:48 INFO  GET /deliveries?limit=50&page=1 -> 200 (25 items, ids 31-55)
+2026-11-12 15:07:48 ERROR TypeError: d.amount.toFixed is not a function (it is undefined)
+2026-11-12 15:09:02 WARN  no network (TypeError: Network request failed)
+2026-11-12 15:09:02 WARN  Possible unhandled promise rejection
+2026-11-12 15:12:20 INFO  POST /deliveries/33/complete -> no answer after 30s
+2026-11-12 15:12:21 INFO  POST /deliveries/33/complete (try 2) -> 409
+2026-11-12 15:12:21 INFO  POST /deliveries/33/complete (try 3) -> 409
+2026-11-12 15:12:22 INFO  POST /deliveries/33/complete (try 4) -> 409
+2026-11-12 15:12:22 INFO  POST /deliveries/33/complete (try 5) -> 409
+2026-11-12 15:12:22 INFO  delivery 33 removed from the screen
+2026-11-12 15:12:22 WARN  showing alert: Error
+2026-11-12 15:20:05 INFO  start; no cached list used
